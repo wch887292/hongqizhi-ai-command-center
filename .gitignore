@@ -1,0 +1,35 @@
+# 虹启智AI指挥中心 - 全局 Git 忽略
+# 晋江市虹启智信息咨询工作室 / 飞扬研发中心 / 负责人 吴赐虹
+
+# 依赖
+node_modules/
+
+# 构建产物
+dist/
+build/
+
+# 数据
+backend/data/
+backend/uploads/
+*.db
+*.db-shm
+*.db-wal
+
+# 环境变量
+.env
+.env.local
+!.env.example
+
+# 日志
+*.log
+npm-debug.log*
+
+# IDE / 系统
+.vscode/
+.idea/
+.DS_Store
+*.local
+
+# 缓存
+.vite/
+.cache/
